@@ -8,7 +8,7 @@ import (
 	"syscall"
 
 	"github.com/charmbracelet/fang"
-	"github.com/tamnd/neteasemusic-cli-cli/cli"
+	"github.com/tamnd/neteasemusic-cli/cli"
 )
 
 func main() {

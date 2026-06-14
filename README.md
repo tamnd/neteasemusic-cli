@@ -9,10 +9,10 @@ tools. No API key, nothing to run alongside it.
 ## Install
 
 ```bash
-go install github.com/tamnd/neteasemusic-cli-cli/cmd/neteasemusic@latest
+go install github.com/tamnd/neteasemusic-cli/cmd/neteasemusic@latest
 ```
 
-Or grab a prebuilt binary from the [releases](https://github.com/tamnd/neteasemusic-cli-cli/releases), or run
+Or grab a prebuilt binary from the [releases](https://github.com/tamnd/neteasemusic-cli/releases), or run
 the container image:
 
 ```bash
