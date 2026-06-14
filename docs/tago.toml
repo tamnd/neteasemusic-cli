@@ -1,0 +1,10 @@
+title       = "neteasemusic"
+baseURL     = "https://neteasemusic-cli-cli.tamnd.com/"
+description = "Search NetEase Cloud Music (网易云音乐)"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/neteasemusic-cli-cli"
